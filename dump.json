@@ -1,0 +1,187 @@
+{
+    "theatre": "SilverCity Brampton Cinemas",
+    "theatreId": 7411,
+    "dates": [
+        {
+            "startDate": "2026-04-02T00:00:00",
+            "movies": [
+                {
+                    "id": 60740,
+                    "presentationType": "Film Presentation",
+                    "name": "Dhurandhar The Revenge (Hindi w/e.s.t.)",
+                    "filmUrl": "dhurandhar-the-revenge-hindi-west",
+                    "isEvent": false,
+                    "runtimeInMinutes": 250,
+                    "smallPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/60740_130_193.jpg",
+                    "mediumPosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/60740_320_470.jpg",
+                    "largePosterImageUrl": "https://mediafiles.cineplex.com/Central/Film/Posters/60740_768_1024.jpg",
+                    "genres": [
+                        "International"
+                    ],
+                    "experiences": [
+                        {
+                            "experienceTypes": [
+                                "UltraAVX"
+                            ],
+                            "order": 2,
+                            "isCcEnabled": false,
+                            "isDsEnabled": false,
+                            "sessions": [
+                                {
+                                    "seatMapUrl": "https://www.cineplex.com/en-Mobile/ticketing/preview?theatreId=7411&showtimeId=432549&dbox=False",
+                                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=432549&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=432549&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=432549&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=432549&a=0000000001&l=7411&m=dhurandhar-the-revenge-hindi-west&ss=False",
+                                    "showtimeShareKey": "v:432549_t:7411_a:0000000001",
+                                    "vistaSessionId": 432549,
+                                    "areaCode": "0000000001",
+                                    "showStartDateTime": "2026-04-02T18:45:00",
+                                    "showStartDateTimeUtc": "2026-04-02T22:45:00Z",
+                                    "isInThePast": false,
+                                    "isReservedSeating": true,
+                                    "isShowtimeEnabledOnline": true,
+                                    "seatsRemaining": 241,
+                                    "isSoldOut": false,
+                                    "auditorium": "AVX #1"
+                                }
+                            ]
+                        },
+                        {
+                            "experienceTypes": [
+                                "Regular"
+                            ],
+                            "order": 3,
+                            "isCcEnabled": false,
+                            "isDsEnabled": false,
+                            "sessions": [
+                                {
+                                    "seatMapUrl": "https://www.cineplex.com/en-Mobile/ticketing/preview?theatreId=7411&showtimeId=432522&dbox=False",
+                                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=432522&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=432522&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=432522&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=432522&a=0000000001&l=7411&m=dhurandhar-the-revenge-hindi-west&ss=False",
+                                    "showtimeShareKey": "v:432522_t:7411_a:0000000001",
+                                    "vistaSessionId": 432522,
+                                    "areaCode": "0000000001",
+                                    "showStartDateTime": "2026-04-02T12:15:00",
+                                    "showStartDateTimeUtc": "2026-04-02T16:15:00Z",
+                                    "isInThePast": false,
+                                    "isReservedSeating": true,
+                                    "isShowtimeEnabledOnline": true,
+                                    "seatsRemaining": 334,
+                                    "isSoldOut": false,
+                                    "auditorium": "Aud 8"
+                                },
+                                {
+                                    "seatMapUrl": "https://www.cineplex.com/en-Mobile/ticketing/preview?theatreId=7411&showtimeId=432527&dbox=False",
+                                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=432527&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=432527&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=432527&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=432527&a=0000000001&l=7411&m=dhurandhar-the-revenge-hindi-west&ss=False",
+                                    "showtimeShareKey": "v:432527_t:7411_a:0000000001",
+                                    "vistaSessionId": 432527,
+                                    "areaCode": "0000000001",
+                                    "showStartDateTime": "2026-04-02T13:30:00",
+                                    "showStartDateTimeUtc": "2026-04-02T17:30:00Z",
+                                    "isInThePast": false,
+                                    "isReservedSeating": true,
+                                    "isShowtimeEnabledOnline": true,
+                                    "seatsRemaining": 136,
+                                    "isSoldOut": false,
+                                    "auditorium": "Aud 2"
+                                },
+                                {
+                                    "seatMapUrl": "https://www.cineplex.com/en-Mobile/ticketing/preview?theatreId=7411&showtimeId=432530&dbox=False",
+                                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=432530&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=432530&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=432530&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=432530&a=0000000001&l=7411&m=dhurandhar-the-revenge-hindi-west&ss=False",
+                                    "showtimeShareKey": "v:432530_t:7411_a:0000000001",
+                                    "vistaSessionId": 432530,
+                                    "areaCode": "0000000001",
+                                    "showStartDateTime": "2026-04-02T14:20:00",
+                                    "showStartDateTimeUtc": "2026-04-02T18:20:00Z",
+                                    "isInThePast": false,
+                                    "isReservedSeating": true,
+                                    "isShowtimeEnabledOnline": true,
+                                    "seatsRemaining": 134,
+                                    "isSoldOut": false,
+                                    "auditorium": "Aud 6"
+                                },
+                                {
+                                    "seatMapUrl": "https://www.cineplex.com/en-Mobile/ticketing/preview?theatreId=7411&showtimeId=432542&dbox=False",
+                                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=432542&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=432542&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=432542&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=432542&a=0000000001&l=7411&m=dhurandhar-the-revenge-hindi-west&ss=False",
+                                    "showtimeShareKey": "v:432542_t:7411_a:0000000001",
+                                    "vistaSessionId": 432542,
+                                    "areaCode": "0000000001",
+                                    "showStartDateTime": "2026-04-02T17:15:00",
+                                    "showStartDateTimeUtc": "2026-04-02T21:15:00Z",
+                                    "isInThePast": false,
+                                    "isReservedSeating": true,
+                                    "isShowtimeEnabledOnline": true,
+                                    "seatsRemaining": 314,
+                                    "isSoldOut": false,
+                                    "auditorium": "Aud 8"
+                                },
+                                {
+                                    "seatMapUrl": "https://www.cineplex.com/en-Mobile/ticketing/preview?theatreId=7411&showtimeId=432554&dbox=False",
+                                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=432554&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=432554&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=432554&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=432554&a=0000000001&l=7411&m=dhurandhar-the-revenge-hindi-west&ss=False",
+                                    "showtimeShareKey": "v:432554_t:7411_a:0000000001",
+                                    "vistaSessionId": 432554,
+                                    "areaCode": "0000000001",
+                                    "showStartDateTime": "2026-04-02T19:20:00",
+                                    "showStartDateTimeUtc": "2026-04-02T23:20:00Z",
+                                    "isInThePast": false,
+                                    "isReservedSeating": true,
+                                    "isShowtimeEnabledOnline": true,
+                                    "seatsRemaining": 84,
+                                    "isSoldOut": false,
+                                    "auditorium": "Aud 6"
+                                },
+                                {
+                                    "seatMapUrl": "https://www.cineplex.com/en-Mobile/ticketing/preview?theatreId=7411&showtimeId=432564&dbox=False",
+                                    "ticketingUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=432564&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "ticketingRedesignUrl": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/redirect-to-ticketing?VistaSessionId=432564&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "getTicketingUrlApi": "https://apis.cineplex.com/prod/ticketing/api/v1/routing/ticketing-url?VistaSessionId=432564&VISTAHOCategoryCode=0000000001&LocationId=7411&IsSeriesShowtime=False",
+                                    "deeplinkUrl": "https://apis.cineplex.com/prod/cpx/theatrical/deeplink?s=432564&a=0000000001&l=7411&m=dhurandhar-the-revenge-hindi-west&ss=False",
+                                    "showtimeShareKey": "v:432564_t:7411_a:0000000001",
+                                    "vistaSessionId": 432564,
+                                    "areaCode": "0000000001",
+                                    "showStartDateTime": "2026-04-02T22:15:00",
+                                    "showStartDateTimeUtc": "2026-04-03T02:15:00Z",
+                                    "isInThePast": false,
+                                    "isReservedSeating": true,
+                                    "isShowtimeEnabledOnline": true,
+                                    "seatsRemaining": 286,
+                                    "isSoldOut": false,
+                                    "auditorium": "Aud 8"
+                                }
+                            ]
+                        }
+                    ],
+                    "brightcoveVideoId": "ref:Dhurandhar: The Revenge Trailer 2026",
+                    "localRating": "18A",
+                    "ratingDescription": "Suitable for persons 18 years of age or older. Persons under 18 must be accompanied by an adult.",
+                    "warnings": [
+                        "Violence"
+                    ],
+                    "languageCode": "HI",
+                    "language": "Hindi",
+                    "subtitleLanguage": "English",
+                    "marketLanguageCode": "EN",
+                    "detailPageUrl": "https://www.cineplex.com/Movie/dhurandhar-the-revenge-hindi-west",
+                    "passesAllowed": true,
+                    "hasSeriesTicketing": false,
+                    "hasPosterImage": true
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,1 @@
+ADD RESEND_API_KEY in .env file and add sender information to send emails to people you want in send_email function in main.py file.
